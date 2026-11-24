@@ -161,6 +161,14 @@ footer {
   .categories { grid-template-columns: 1fr; }
   .section { padding: 65px 7%; }
 }
+
+.app-cta { background:#eae9de; padding:48px 7%; text-align:center; border-bottom:1px solid #d8d5c5; }
+.app-cta h2 { margin:12px 0 18px; }
+.app-cta .button { background:#293f32; border-radius:6px; font-size:14px; font-weight:bold; }
+.app-cta .install-help { max-width:680px; margin:20px auto 0; font-size:14px; line-height:1.7; }
+.app-cta summary { cursor:pointer; font-weight:bold; }
+.app-cta .eyebrow { color:#74603b; }
+.app-cta .button:focus-visible, .app-cta summary:focus-visible { outline:3px solid #b99b64; outline-offset:4px; }
 </style>
 </head>
 <body>
@@ -171,6 +179,7 @@ footer {
     <a href="#home">Home</a>
     <a href="#chi-siamo">Chi siamo</a>
     <a href="#prodotti">Prodotti</a>
+    <a href="#app">App</a>
     <a href="#contatti">Contatti</a>
   </nav>
 </header>
@@ -183,6 +192,19 @@ footer {
     <p>Un mondo di profumi, piante e piccoli gesti quotidiani. Scopri il piacere di prenderti cura di te.</p>
     <a class="button" href="#prodotti">Scopri il nostro mondo</a>
   </div>
+</section>
+
+<section class="app-cta" id="app">
+  <p class="eyebrow">Erbamedica sempre con te</p>
+  <h2>La tua erboristeria sullo smartphone.</h2>
+  <p class="description">Scopri i prodotti e invia le tue richieste d'ordine tramite WhatsApp. Ritira gratuitamente in erboristeria oppure richiedi la consegna nei comuni serviti.</p>
+  <a class="button" href="https://erbamedica-shop.erbamedica2.workers.dev/">📱 Apri e installa l'app gratuita</a>
+  <details class="install-help">
+    <summary>Come installare l'app su Android e iPhone</summary>
+    <p><strong>Android:</strong> apri il negozio con Chrome, tocca il menu ⋮ e scegli «Installa app» oppure «Aggiungi a schermata Home», se disponibile.</p>
+    <p><strong>iPhone:</strong> apri il negozio con Safari, tocca Condividi e scegli «Aggiungi alla schermata Home», quindi conferma.</p>
+    <p>Puoi anche utilizzare il negozio direttamente dal browser, senza installarlo.</p>
+  </details>
 </section>
 
 <section class="section about" id="chi-siamo">
